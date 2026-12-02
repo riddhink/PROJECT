@@ -1,0 +1,29 @@
+Verify login with valid credentials.
+
+
+
+Verify login with invalid credentials.
+
+
+
+Check cart total for 3 thalis × ₹120 = ₹360.
+
+
+
+Verify checkout with a valid delivery address.
+
+
+
+Verify payment success for ₹360.
+
+
+
+Verify payment failure for ₹500.
+
+
+
+Verify order confirmation after successful payment.
+
+
+
+Verify that an unsuccessful payment does not confirm the order.
